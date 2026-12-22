@@ -1,0 +1,45 @@
+.initial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.initial__icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  color: var(--sky);
+  background: var(--sky-soft);
+  border-radius: 18px;
+}
+
+.initial__title {
+  margin-top: 20px;
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.initial__text {
+  max-width: 420px;
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.initial__suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.initial__label {
+  font-size: 0.8125rem;
+  color: var(--text-faint);
+}

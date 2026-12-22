@@ -1,0 +1,106 @@
+.daily__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.day {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) minmax(150px, 280px);
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+
+.day:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.day:last-child {
+  padding-bottom: 0;
+}
+
+.day__name {
+  display: flex;
+  flex-direction: column;
+}
+
+.day__weekday {
+  font-weight: 600;
+}
+
+.day__date {
+  font-size: 0.75rem;
+  color: var(--text-faint);
+}
+
+.day__condition {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.day__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--sky);
+}
+
+.day__label {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.day__temps {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
+  align-items: center;
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.day__min {
+  text-align: right;
+  color: var(--text-muted);
+}
+
+.day__max {
+  font-weight: 600;
+}
+
+.day__bar {
+  position: relative;
+  height: 6px;
+  background: var(--surface-2);
+  border-radius: 999px;
+}
+
+.day__range {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, var(--cyan), var(--sky));
+  border-radius: inherit;
+}
+
+@media (max-width: 640px) {
+  .day {
+    grid-template-columns: 64px minmax(0, 1fr);
+    row-gap: 8px;
+  }
+
+  .day__condition {
+    gap: 10px;
+  }
+
+  .day__temps {
+    grid-column: 1 / -1;
+  }
+}

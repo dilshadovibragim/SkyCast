@@ -1,0 +1,122 @@
+.current {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.current__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.current__place {
+  min-width: 0;
+}
+
+.current__city {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.375rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.current__city svg {
+  flex-shrink: 0;
+  color: var(--sky);
+}
+
+.current__region {
+  margin-top: 2px;
+  padding-left: 26px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.current__favorite.is-active {
+  color: #ffd166;
+}
+
+.current__time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.current__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.current__temp {
+  display: flex;
+  align-items: flex-start;
+  font-size: clamp(4rem, 9vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.current__unit {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+
+.current__condition {
+  margin-top: 10px;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.current__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--sky);
+}
+
+.current__facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding-top: 18px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+}
+
+.current__facts dt {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.current__facts dd {
+  margin: 2px 0 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 420px) {
+  .current {
+    padding: 20px;
+  }
+
+  .current__icon svg {
+    width: 64px;
+    height: 64px;
+  }
+}

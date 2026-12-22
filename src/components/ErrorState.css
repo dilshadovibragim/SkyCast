@@ -1,0 +1,62 @@
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px 24px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.error-state__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  color: var(--danger);
+  background: var(--danger-soft);
+  border-radius: 16px;
+}
+
+.error-state__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.error-state__message {
+  max-width: 420px;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.error-state--compact {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  text-align: left;
+  background: transparent;
+  border: 0;
+}
+
+.error-state--compact .error-state__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+
+.error-state--compact .error-state__body {
+  flex: 1 1 180px;
+}
+
+.error-state--compact .error-state__title {
+  font-size: 0.9rem;
+}
+
+.error-state--compact .error-state__message {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+}
